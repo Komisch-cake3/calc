@@ -1,4 +1,3 @@
-
 ## Komi's Calculator
 
 Practicing Javascript so I make calculator
@@ -15,4 +14,10 @@ Lowk I forgot ot take photos but i finished the calculator now im tryna decoarte
 
 12/22/2026 5:11pm
 <img width="1470" height="798" alt="Screenshot 2026-12-22 at 5 11 56 PM" src="https://github.com/user-attachments/assets/19a53720-7438-4cc2-a0ed-e8eec8de3f52" />
+
 It has been decorated like someone's sketchbook or notebook where they do math... hopefully it looks ok.. i might change it some time whenever..
+
+12/22/2026 5:45pm
+<img width="1467" height="822" alt="Screenshot 2026-12-22 at 5 45 11 PM" src="https://github.com/user-attachments/assets/944b5aaa-c414-43b5-bca7-d17e6873f616" />
+
+Finally finished my website and I am happy. 
