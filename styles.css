@@ -66,10 +66,13 @@ button:active{
     border-radius: 35px;
     padding: 25px;
     position: absolute;
-    left: 320px;
+    left: 500px;
+    top: 100px;
     size: 50%;
     overflow-x: hidden;
     overflow-y: hidden;
+    z-index: 3;
+    box-shadow: 10px 10px 5px rgba(183, 82, 141, 0.45);
 }
 
 #display{
@@ -83,3 +86,36 @@ button:active{
     color:#f14f98;
 }
 
+.photo{
+    position: relative;
+    left: -10px;
+}
+
+.photo1{
+    position: relative;
+    left: -15px;
+    z-index:0;
+}
+
+.photo2{
+     position: relative;
+    left: -18px;
+    z-index:0;
+}
+
+.photo3{
+    position: relative;
+    left: -18px;
+    z-index:0;
+}
+
+.photo4{
+    position: relative;
+    left: -40px;
+}
+
+.photo5{
+    position: relative;
+    left: 40px;
+    top: 50px;
+}
