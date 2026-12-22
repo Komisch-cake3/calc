@@ -88,39 +88,6 @@ button:active{
     color:#f14f98;
 }
 
-.photo{
-    position: relative;
-    left: -10px;
-}
-
-.photo1{
-    position: relative;
-    left: -15px;
-    z-index:0;
-}
-
-.photo2{
-     position: relative;
-    left: -18px;
-    z-index:0;
-}
-
-.photo3{
-    position: relative;
-    left: -18px;
-    z-index:0;
-}
-
-.photo4{
-    position: relative;
-    left: -40px;
-}
-
-.photo5{
-    position: relative;
-    left: 40px;
-    top: 50px;
-}
 
 .meow{
     position: relative;
@@ -161,3 +128,9 @@ button:active{
     z-index:2;
 }
 
+.title{
+    
+    font-family: "Handjet", sans-serif;
+    size: 500px;
+    z-index: 5;
+}
