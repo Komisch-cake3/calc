@@ -1,0 +1,26 @@
+body{
+    background-color: #fecae1;
+}
+
+button{
+    height: 75px;
+    width: 75px;
+    border-radius: 50px;
+    border-color: #f4abcc;
+    background-color: #fff0f6;
+    border-style: solid;
+    cursor: pointer;
+}
+
+#keys{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    
+}
+
+#calculator{
+    background-color: #ffebf4;
+    width: 400px;
+    height: 500px;
+    border-radius: 35px;
+}
