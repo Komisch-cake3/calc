@@ -129,8 +129,11 @@ button:active{
 }
 
 .title{
-    
+    position: relative;
+    left: 570px;
+    top: 10px;
     font-family: "Handjet", sans-serif;
-    size: 500px;
+    font-size: 50px;
+    color:#f14f98;
     z-index: 5;
 }
