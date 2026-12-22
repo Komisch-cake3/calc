@@ -5,11 +5,14 @@ Practicing Javascript so I make calculator
 
 ## Motive
 
-I don't wanna be dumb and rot during my 2 weeks off so im doing this instead
-
+I wanted to pratcive my Javascript so i made this very simple by following a Bro Code tutorial. I hope I can improve my coding skills tho
 ## Development Diary
 
 12/22/2026 3:44pm
 <img width="1470" height="837" alt="Screenshot 2026-12-22 at 3 44 33 PM" src="https://github.com/user-attachments/assets/ac98e069-f886-4be2-a7c7-e2bc635d85bd" />
 
 Lowk I forgot ot take photos but i finished the calculator now im tryna decoarte it. :p 
+
+12/22/2026 5:11pm
+<img width="1470" height="798" alt="Screenshot 2026-12-22 at 5 11 56 PM" src="https://github.com/user-attachments/assets/19a53720-7438-4cc2-a0ed-e8eec8de3f52" />
+It has been decorated like someone's sketchbook or notebook where they do math... hopefully it looks ok.. i might change it some time whenever..
