@@ -121,3 +121,43 @@ button:active{
     left: 40px;
     top: 50px;
 }
+
+.meow{
+    position: relative;
+    left: 500px;
+    top: 230px;
+    width:30%;
+    z-index: 2;
+    transform:rotate(14deg);
+}
+
+.scribble{
+    opacity: 70%;
+    width: 25%;
+
+}
+
+.pib{
+    width: 20%;
+    position: relative;
+    bottom: 530px;
+    left: 150px;
+    transform: rotate(-15deg);
+}
+
+.ai{
+    width: 10%;
+    position: relative;
+    bottom: 500px;
+    left: 900px;
+    transform: rotate(40deg);
+}
+
+.star2{
+    position: relative;
+    left: 600px;
+    bottom: 700px;
+    transform: rotate(45deg);
+    z-index:2;
+}
+
