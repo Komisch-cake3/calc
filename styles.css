@@ -1,26 +1,79 @@
+
+.handjet-<uniquifier> {
+  font-family: "Handjet", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:
+    "ELGR" 1,
+    "ELSH" 2;
+}
+
 body{
     background-color: #fecae1;
+    overflow-x: hidden;
 }
 
 button{
-    height: 75px;
-    width: 75px;
+    height: 80px;
+    width: 80px;
     border-radius: 50px;
     border-color: #f4abcc;
     background-color: #fff0f6;
     border-style: solid;
     cursor: pointer;
+    font-family: "Handjet", sans-serif;
+    font-size: 40px;
+    color:#f4abcc
+}
+
+button:hover{
+    background-color:#fff9fb;
+}
+
+button:active{
+    scale: 1.05;
+    background-color:#fff9fb;
+}
+
+.function{
+    background-color: #f28ab9;
+    border-color: #f14f98;
+    color:#f14f98;
+}
+
+button:hover{
+    background-color:#fff9fb;
+}
+
+button:active{
+    scale: 1.05;
+    background-color:#fff9fb;
 }
 
 #keys{
     display: grid;
     grid-template-columns: repeat(4, 1fr);
-    
+    padding-top: 10px;
+    gap: 10px;
 }
 
 #calculator{
-    background-color: #ffebf4;
+    background-color: hsl(333, 100%, 86%);
     width: 400px;
-    height: 500px;
+    height: 550px;
     border-radius: 35px;
+    padding: 25px;
+    position: absolute;
+    left: 320px;
 }
+
+#input{
+    background-color: #fff0f6;
+    border-style: none;
+    width: 100%;
+    height: 100px;
+    border-top-left-radius: 25px;
+    border-top-right-radius: 25px;
+}
+
