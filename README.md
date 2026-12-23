@@ -1,6 +1,8 @@
 ## Komi's Calculator
 
-Practicing Javascript so I make calculator
+A basic calculator that reminds you of your school notebook!
+
+Demo: https://komisch-cake3.github.io/calc/
 
 ## Motive
 
@@ -21,3 +23,8 @@ It has been decorated like someone's sketchbook or notebook where they do math..
 <img width="1467" height="822" alt="Screenshot 2026-12-22 at 5 45 11 PM" src="https://github.com/user-attachments/assets/944b5aaa-c414-43b5-bca7-d17e6873f616" />
 
 Finally finished my website and I am happy. 
+
+12/22/2026 6:01pm
+<img width="1470" height="805" alt="Screenshot 2026-12-22 at 6 02 05 PM" src="https://github.com/user-attachments/assets/24500458-9ec9-48ce-b99a-f571b30198c6" />
+
+I lied. I added music, now it's finished and I am happy!
