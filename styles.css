@@ -137,3 +137,12 @@ button:active{
     color:#f14f98;
     z-index: 5;
 }
+
+.audio{
+    position: absolute;
+    top: 700px;
+    background: #f09cc2;
+    border-radius: 50px;
+    padding: 10px;
+    width: 300px;
+}
